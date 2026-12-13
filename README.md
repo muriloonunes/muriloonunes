@@ -142,11 +142,8 @@ Sunday                   101 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               1 hr 35 mins        ███████████████████░░░░░░   74.17 % 
-JSON                     33 mins             ██████░░░░░░░░░░░░░░░░░░░   25.82 % 
-XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
-Image (svg)              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
-Java                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+JSON                     15 mins             █████████████████████████   99.46 % 
+TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -156,7 +153,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 12/12/2026 17:58:32 UTC
+ Last Updated on 13/12/2026 17:22:56 UTC
 <!--END_SECTION:waka-->
 
 ## 📫 Reach Me
